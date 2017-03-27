@@ -96,13 +96,15 @@
 
 * **Data Params**
 
-   **Required:**
- 
-   `Autorization=[string]`
+   None
+
+* **Header Params**
+
+  None
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 200 OK <br />
     **Content:** `{"count":39,"next":null,"previous":null,"results":[{"name":"ags","slug":"ags","icon":null,"website":"http://www.adventuregamestudio.co.uk/","versions":[{"version":"3.4.1.0","architecture":"x86_64","url":"https://lutris.net/files/runners/ags-3.4.1.0-x86_64.tar.gz","default":true}]},{"name":"Atari800","slug":"atari800","icon":null,"website":"http://atari800.sourceforge.net/","versions":[{"version":"3.1.0","architecture":"i386","url":"https://lutris.net/files/runners/atari800-3.1.0-i686.tar.gz","default":false},{"version":"3.1.0","architecture":"x86_64","url":"https://lutris.net/files/runners/atari800-3.1.0-x86_64.tar.gz","default":false}]}]}`
 
 * **Sample Call:**
