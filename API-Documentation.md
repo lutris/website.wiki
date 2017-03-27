@@ -44,7 +44,7 @@
 
 **Get Games**
 ------------------
-  Returns game list.
+  Returns the game list.
 
 * **URL**
 
